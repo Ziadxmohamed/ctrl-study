@@ -1,26 +1,26 @@
 {
   "demo": false,
-  "lastAttemptAt": "2026-12-10T22:58:23.525Z",
-  "lastSuccessAt": "2026-12-10T22:58:23.525Z",
+  "lastAttemptAt": "2026-12-11T12:05:53.991Z",
+  "lastSuccessAt": "2026-12-11T12:05:53.991Z",
   "status": "ok",
   "channels": [
     {
       "id": "mohamed-salah",
       "status": "ok",
       "videoCount": 659,
-      "lastSuccessAt": "2026-12-10T22:58:23.525Z"
+      "lastSuccessAt": "2026-12-11T12:05:53.991Z"
     },
     {
       "id": "channel-d51fd8b2303eb948",
       "status": "ok",
       "videoCount": 744,
-      "lastSuccessAt": "2026-12-10T22:58:23.525Z"
+      "lastSuccessAt": "2026-12-11T12:05:53.991Z"
     },
     {
       "id": "channel-d3a622813f0998be",
       "status": "ok",
       "videoCount": 202,
-      "lastSuccessAt": "2026-12-10T22:58:23.525Z"
+      "lastSuccessAt": "2026-12-11T12:05:53.991Z"
     }
   ]
 }
